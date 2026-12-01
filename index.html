@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LA VITA — Ресторан современной кухни</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#home" class="logo">LA VITA<span>.</span></a>
+
+        <nav class="nav">
+            <a href="#home">Главная</a>
+            <a href="#about">О ресторане</a>
+            <a href="#menu">Меню</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <a href="#booking" class="header-button">Забронировать</a>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="subtitle">РЕСТОРАН СОВРЕМЕННОЙ КУХНИ</span>
+                <h1>Вкус, который<br>запоминается</h1>
+                <p>Изысканные блюда, особенная атмосфера и моменты, которые хочется повторить.</p>
+                <a href="#menu" class="main-button">Открыть меню</a>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="section-heading">
+                <span class="subtitle">НАША ФИЛОСОФИЯ</span>
+                <h2>Искусство наслаждаться жизнью</h2>
+                <p>Мы соединяем свежие продукты, авторские рецепты и любовь к настоящей гастрономии.</p>
+            </div>
+        </section>
+
+        
+
+<section class="features section">
+    <div class="section-heading">
+        <span class="subtitle">НАША ФИЛОСОФИЯ</span>
+        <h2>Особенное внимание к деталям</h2>
+        <p>Мы верим, что идеальный вечер складывается из мелочей.</p>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <span class="feature-number">01</span>
+            <h3>Свежие продукты</h3>
+            <p>Тщательно отбираем ингредиенты для каждого блюда.</p>
+        </div>
+
+        <div class="feature-card">
+            <span class="feature-number">02</span>
+            <h3>Авторская кухня</h3>
+            <p>Создаём интересные сочетания вкусов и текстур.</p>
+        </div>
+
+        <div class="feature-card">
+            <span class="feature-number">03</span>
+            <h3>Особенная атмосфера</h3>
+            <p>Продумываем пространство для комфортного отдыха.</p>
+        </div>
+
+        <div class="feature-card">
+            <span class="feature-number">04</span>
+            <h3>Забота о гостях</h3>
+            <p>Стремимся сделать каждый визит приятным.</p>
+        </div>
+    </div>
+</section>
+
+
+
+        <section class="booking section" id="booking">
+            <div class="section-heading">
+                <span class="subtitle">ВАШ ВЕЧЕР НАЧИНАЕТСЯ ЗДЕСЬ</span>
+                <h2>Забронировать столик</h2>
+                <p>Оставьте заявку, и мы свяжемся с вами.</p>
+            </div>
+
+            <form id="booking-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Номер телефона" required>
+                <input type="date" required>
+                <select required>
+                    <option value="">Количество гостей</option>
+                    <option>1–2 человека</option>
+                    <option>3–4 человека</option>
+                    <option>5–6 человек</option>
+                </select>
+                <button type="submit" class="main-button">Отправить заявку</button>
+                <p id="form-message"></p>
+            </form>
+        </section>
+    </main>
+
+    
+<section class="contacts section" id="contacts">
+    <div class="section-heading">
+        <span class="subtitle">МЫ ЖДЁМ ВАС</span>
+        <h2>Проведите вечер в LA VITA</h2>
+        <p>Будем рады стать частью ваших особенных моментов.</p>
+    </div>
+
+    <div class="contacts-grid">
+        <div class="contact-card">
+            <span>01</span>
+            <h3>Наш адрес</h3>
+            <p>Адрес ресторана будет добавлен позже</p>
+        </div>
+
+        <div class="contact-card">
+            <span>02</span>
+            <h3>Телефон</h3>
+            <p>Номер телефона будет добавлен позже</p>
+        </div>
+
+        <div class="contact-card">
+            <span>03</span>
+            <h3>Время работы</h3>
+            <p>Ежедневно · 12:00–23:00</p>
+        </div>
+    </div>
+
+    <div class="contacts-action">
+        <a href="#booking" class="main-button">Забронировать столик</a>
+    </div>
+</section>
+
+<footer>
+    <a href="#home" class="logo">LA VITA<span>.</span></a>
+    <p>Ресторан современной кухни</p>
+    <small>© 2026 LA VITA. Учебный проект.</small>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
